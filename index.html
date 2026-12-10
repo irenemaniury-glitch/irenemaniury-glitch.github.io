@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Irene Maniury Panggabean — Portfolio</title>
+<meta name="description" content="Portfolio of Irene Maniury Panggabean: freight forwarding operations, research and stakeholder coordination. Government Studies graduate, Universitas Diponegoro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+  :root {
+    --bg: #f7f4ee;
+    --bg-soft: #efeae1;
+    --paper: #fffdf9;
+    --ink: #1d1c1a;
+    --ink-2: #3c3934;
+    --muted: #6f695f;
+    --line: #ddd5c7;
+    --accent: #8a6a3b;
+    --accent-deep: #6b4f27;
+    --navy: #1f2f3d;
+    --serif: "Cormorant Garamond", "Times New Roman", Georgia, serif;
+    --sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+    --radius: 14px;
+    --ease: cubic-bezier(.2,.7,.2,1);
+    --max: 1120px;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: var(--sans); font-size: 16px; line-height: 1.65; font-weight: 400;
+    -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  }
+  html.modal-open { overflow: hidden; }
+  a { color: inherit; }
+  button { font: inherit; color: inherit; }
+  img { max-width: 100%; display: block; }
+  ::selection { background: #e7d9bf; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+  .container { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 28px; }
+  .skip { position: absolute; left: -9999px; top: 12px; background: var(--ink); color: #fff; padding: 8px 14px; border-radius: 8px; z-index: 100; }
+  .skip:focus { left: 12px; }
+
+  /* ---------- Nav ---------- */
+  .nav {
+    position: fixed; inset: 0 0 auto 0; z-index: 50;
+    transition: background .35s var(--ease), box-shadow .35s var(--ease), backdrop-filter .35s;
+  }
+  .nav.scrolled { background: rgba(247,244,238,.86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); box-shadow: 0 1px 0 var(--line); }
+  .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .mono {
+    width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--ink);
+    display: grid; place-items: center; font-family: var(--serif); font-size: 17px; font-weight: 600; letter-spacing: .04em;
+  }
+  .brand-name { font-family: var(--serif); font-size: 20px; font-weight: 500; letter-spacing: .01em; }
+  .nav-links { display: flex; gap: 30px; list-style: none; margin: 0; padding: 0; }
+  .nav-links a {
+    text-decoration: none; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-2);
+    position: relative; padding: 6px 0;
+  }
+  .nav-links a::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--accent);
+    transform: scaleX(0); transform-origin: left; transition: transform .35s var(--ease);
+  }
+  .nav-links a:hover::after, .nav-links a.active::after { transform: scaleX(1); }
+  .nav-links a.active { color: var(--ink); }
+  .menu-btn { display: none; background: none; border: 0; padding: 10px; cursor: pointer; }
+  .menu-btn span { display: block; width: 22px; height: 1.5px; background: var(--ink); margin: 5px 0; transition: transform .3s var(--ease), opacity .3s; }
+  .menu-btn[aria-expanded="true"] span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+  .menu-btn[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .menu-btn[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+  /* ---------- Hero ---------- */
+  .hero { min-height: 100vh; min-height: 100svh; display: flex; align-items: center; padding: 120px 0 72px; position: relative; overflow: hidden; }
+  .hero::before {
+    content: ""; position: absolute; width: 640px; height: 640px; right: -180px; top: -120px; border-radius: 50%;
+    border: 1px solid var(--line); pointer-events: none;
+  }
+  .hero::after {
+    content: ""; position: absolute; width: 420px; height: 420px; right: -60px; top: 0; border-radius: 50%;
+    border: 1px solid var(--line); pointer-events: none;
+  }
+  .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.35fr 1fr; gap: 64px; align-items: end; }
+  .eyebrow { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--accent); font-weight: 500; margin: 0 0 22px; display: flex; align-items: center; gap: 14px; }
+  .eyebrow::before { content: ""; width: 36px; height: 1px; background: var(--accent); }
+  h1 {
+    font-family: var(--serif); font-weight: 400; font-size: clamp(48px, 7.4vw, 96px); line-height: .98; letter-spacing: -.01em; margin: 0 0 28px;
+  }
+  h1 em { font-style: italic; color: var(--accent-deep); }
+  .lead { font-size: 18px; line-height: 1.7; color: var(--ink-2); max-width: 560px; margin: 0 0 36px; font-weight: 300; }
+  .cta { display: flex; flex-wrap: wrap; gap: 14px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px; padding: 14px 26px; border-radius: 999px; text-decoration: none;
+    font-size: 14px; letter-spacing: .04em; border: 1px solid var(--ink); cursor: pointer; background: transparent;
+    transition: background .3s var(--ease), color .3s var(--ease), transform .3s var(--ease);
+  }
+  .btn-solid { background: var(--ink); color: var(--bg); }
+  .btn-solid:hover { background: var(--accent-deep); border-color: var(--accent-deep); }
+  .btn:not(.btn-solid):hover { background: var(--ink); color: var(--bg); }
+  .btn:hover { transform: translateY(-2px); }
+
+  .hero-card {
+    background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px 30px 10px;
+    box-shadow: 0 30px 60px -30px rgba(40,30,15,.18);
+  }
+  .hero-card h2 { font-family: var(--serif); font-weight: 500; font-size: 15px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+  .stat {
+    display: grid; grid-template-columns: 112px 1fr auto; align-items: center; gap: 14px; width: 100%; text-align: left;
+    background: none; border: 0; border-top: 1px solid var(--line); padding: 18px 0; cursor: pointer;
+  }
+  .stat:first-of-type { border-top: 0; }
+  .stat-num { font-family: var(--serif); font-size: 38px; line-height: 1; color: var(--navy); }
+  .stat-label { font-size: 14px; color: var(--ink-2); line-height: 1.45; }
+  .stat-arrow { color: var(--muted); transition: transform .3s var(--ease), color .3s; }
+  .stat:hover .stat-arrow { transform: translateX(4px); color: var(--accent); }
+  .stat:hover .stat-num { color: var(--accent-deep); }
+
+  .scroll-cue { position: absolute; left: 50%; bottom: 26px; transform: translateX(-50%); font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: var(--muted); text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 10px; z-index: 1; }
+  .scroll-cue::after { content: ""; width: 1px; height: 36px; background: linear-gradient(var(--muted), transparent); animation: cue 2.2s var(--ease) infinite; transform-origin: top; }
+  @keyframes cue { 0% { transform: scaleY(0); } 50% { transform: scaleY(1); } 100% { transform: scaleY(1); opacity: 0; } }
+
+  /* ---------- Sections ---------- */
+  section.block { padding: 120px 0; }
+  section.alt { background: var(--bg-soft); }
+  .sec-head { display: grid; grid-template-columns: 260px 1fr; gap: 48px; margin-bottom: 56px; align-items: baseline; }
+  .sec-num { font-family: var(--serif); font-style: italic; font-size: 18px; color: var(--accent); }
+  .sec-num span { display: block; font-family: var(--sans); font-style: normal; font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); margin-top: 4px; }
+  h2.title { font-family: var(--serif); font-weight: 400; font-size: clamp(36px, 4.6vw, 56px); line-height: 1.05; margin: 0; letter-spacing: -.005em; }
+  h2.title em { font-style: italic; color: var(--accent-deep); }
+  .sec-body { display: grid; grid-template-columns: 260px 1fr; gap: 48px; }
+  .hint { font-size: 13px; color: var(--muted); margin: 0; }
+  .hint-icon { display: inline-block; width: 18px; height: 18px; border: 1px solid var(--muted); border-radius: 50%; font-size: 11px; line-height: 16px; text-align: center; margin-right: 8px; }
+
+  /* About */
+  .about-text p { font-size: 19px; line-height: 1.75; color: var(--ink-2); font-weight: 300; margin: 0 0 22px; max-width: 720px; }
+  .about-text p:first-child::first-letter { font-family: var(--serif); float: left; font-size: 74px; line-height: .82; padding: 8px 12px 0 0; color: var(--accent-deep); }
+  .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 44px; border-top: 1px solid var(--line); max-width: 720px; }
+  .fact { padding: 20px 20px 0 0; }
+  .fact dt { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+  .fact dd { margin: 0; font-family: var(--serif); font-size: 21px; line-height: 1.3; }
+
+  /* Entries (experience / leadership) */
+  .entries { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+  .entry-btn {
+    display: grid; grid-template-columns: 200px 1fr auto 40px; gap: 24px; align-items: center;
+    width: 100%; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--line);
+    padding: 30px 8px; cursor: pointer; position: relative; transition: background .35s var(--ease), padding .35s var(--ease);
+  }
+  .entry-btn::before {
+    content: ""; position: absolute; left: 0; top: -1px; bottom: -1px; width: 2px; background: var(--accent);
+    transform: scaleY(0); transition: transform .35s var(--ease);
+  }
+  .entry-btn:hover { background: var(--paper); padding-left: 22px; }
+  .entry-btn:hover::before { transform: scaleY(1); }
+  .entry-date { font-size: 13px; color: var(--muted); letter-spacing: .02em; }
+  .entry-org { display: block; font-family: var(--serif); font-size: 27px; line-height: 1.2; font-weight: 500; }
+  .entry-role { display: block; font-size: 15px; color: var(--ink-2); margin-top: 4px; }
+  .entry-loc { font-size: 13px; color: var(--muted); white-space: nowrap; }
+  .entry-arrow {
+    width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); display: grid; place-items: center;
+    transition: background .35s var(--ease), border-color .35s, color .35s, transform .35s var(--ease);
+  }
+  .entry-btn:hover .entry-arrow { background: var(--ink); border-color: var(--ink); color: var(--bg); transform: rotate(-45deg); }
+  .badge { display: inline-block; font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--accent-deep); border: 1px solid #cdb68f; padding: 2px 8px; border-radius: 999px; margin-left: 10px; vertical-align: middle; font-family: var(--sans); font-weight: 500; }
+
+  /* Education */
+  .edu-card {
+    display: grid; grid-template-columns: 1fr auto; gap: 32px; align-items: center; width: 100%; text-align: left;
+    background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 40px 44px; cursor: pointer;
+    transition: transform .4s var(--ease), box-shadow .4s var(--ease), border-color .4s;
+  }
+  .edu-card:hover { transform: translateY(-4px); box-shadow: 0 30px 60px -34px rgba(40,30,15,.28); border-color: #cdb68f; }
+  .edu-school { font-family: var(--serif); font-size: 34px; line-height: 1.15; display: block; }
+  .edu-degree { display: block; font-size: 16px; color: var(--ink-2); margin: 6px 0 18px; }
+  .edu-meta { display: flex; flex-wrap: wrap; gap: 10px 26px; font-size: 13px; color: var(--muted); }
+  .gpa { text-align: center; border-left: 1px solid var(--line); padding-left: 32px; }
+  .gpa-num { font-family: var(--serif); font-size: 64px; line-height: 1; color: var(--navy); display: block; }
+  .gpa-label { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+  .more { display: inline-flex; align-items: center; gap: 8px; margin-top: 20px; font-size: 13px; letter-spacing: .06em; color: var(--accent-deep); }
+  .more::after { content: "→"; transition: transform .3s var(--ease); }
+  .edu-card:hover .more::after { transform: translateX(4px); }
+
+  /* Achievements */
+  .awards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .award {
+    background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px 28px 28px;
+    display: flex; flex-direction: column; gap: 12px; transition: transform .4s var(--ease), box-shadow .4s var(--ease);
+  }
+  .award:hover { transform: translateY(-4px); box-shadow: 0 26px 50px -32px rgba(40,30,15,.28); }
+  .award-year { font-size: 12px; letter-spacing: .2em; color: var(--accent); text-transform: uppercase; }
+  .award-title { font-family: var(--serif); font-size: 26px; line-height: 1.15; margin: 0; font-weight: 500; }
+  .award-org { font-size: 14px; color: var(--ink-2); margin: 0; line-height: 1.55; }
+  .award-mark { font-family: var(--serif); font-style: italic; font-size: 44px; line-height: 1; color: #cdb68f; }
+
+  /* Skills */
+  .skills-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 56px; }
+  .sub { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); margin: 0 0 18px; font-weight: 500; }
+  .core { list-style: none; margin: 0; padding: 0; counter-reset: c; }
+  .core li { counter-increment: c; display: flex; gap: 18px; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 16px; }
+  .core li::before { content: counter(c, decimal-leading-zero); font-family: var(--serif); font-style: italic; color: var(--accent); min-width: 24px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+  .tab {
+    border: 1px solid var(--line); background: transparent; border-radius: 999px; padding: 9px 18px; font-size: 13px; cursor: pointer;
+    transition: background .3s var(--ease), color .3s, border-color .3s;
+  }
+  .tab:hover { border-color: var(--ink); }
+  .tab[aria-selected="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .panel { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; min-height: 196px; }
+  .panel h3 { font-family: var(--serif); font-weight: 500; font-size: 26px; margin: 0 0 18px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; margin: 0; padding: 0; }
+  .chips li { font-size: 14px; padding: 8px 16px; border-radius: 999px; background: var(--bg); border: 1px solid var(--line); }
+  .panel[hidden] { display: none; }
+  .js .panel:not([hidden]) { animation: fade .45s var(--ease); }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+  /* Contact */
+  .contact { background: var(--navy); color: #f1ece2; padding: 120px 0 0; }
+  .contact .eyebrow { color: #cdb68f; }
+  .contact .eyebrow::before { background: #cdb68f; }
+  .contact h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(40px, 6vw, 76px); line-height: 1.02; margin: 0 0 22px; max-width: 820px; }
+  .contact h2 em { color: #d8c29b; }
+  .contact p.lead { color: #c9c3b8; }
+  .contact-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 56px; border-top: 1px solid rgba(255,255,255,.18); }
+  .contact-item {
+    display: block; padding: 30px 28px 30px 0; text-decoration: none; border-right: 1px solid rgba(255,255,255,.12);
+    transition: background .35s var(--ease), padding .35s var(--ease);
+  }
+  .contact-item:last-child { border-right: 0; }
+  .contact-item:not(:first-child) { padding-left: 28px; }
+  .contact-item:hover { background: rgba(255,255,255,.05); }
+  .contact-k { display: block; font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: #a9a294; margin-bottom: 8px; }
+  .contact-v { font-family: var(--serif); font-size: 23px; word-break: break-word; }
+  .contact-v::after { content: " ↗"; font-family: var(--sans); font-size: 14px; color: #cdb68f; }
+  footer { margin-top: 96px; border-top: 1px solid rgba(255,255,255,.12); padding: 26px 0 34px; font-size: 13px; color: #a9a294; }
+  .foot-inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  footer a { text-decoration: none; }
+  footer a:hover { color: #f1ece2; }
+
+  /* ---------- Dialog ---------- */
+  dialog.detail {
+    width: min(680px, calc(100% - 32px)); max-height: calc(100vh - 48px); max-height: calc(100dvh - 48px);
+    padding: 0; border: 0; border-radius: 18px; background: var(--paper); color: var(--ink);
+    box-shadow: 0 40px 100px -30px rgba(20,15,5,.5); overflow: hidden;
+  }
+  dialog.detail::backdrop { background: rgba(29,28,26,.45); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
+  dialog.detail[open] { animation: pop .4s var(--ease); }
+  dialog.detail[open]::backdrop { animation: fadeIn .4s var(--ease); }
+  @keyframes pop { from { opacity: 0; transform: translateY(18px) scale(.98); } to { opacity: 1; transform: none; } }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  .d-scroll { max-height: inherit; overflow-y: auto; padding: 44px 48px 40px; }
+  .d-close {
+    position: absolute; top: 16px; right: 16px; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line);
+    background: var(--paper); cursor: pointer; font-size: 20px; line-height: 1; display: grid; place-items: center; z-index: 2;
+    transition: background .3s, color .3s, transform .3s var(--ease);
+  }
+  .d-close:hover { background: var(--ink); color: var(--bg); transform: rotate(90deg); }
+  .d-org { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); margin: 0 0 10px; padding-right: 48px; font-weight: 500; }
+  .d-title { font-family: var(--serif); font-weight: 500; font-size: 34px; line-height: 1.12; margin: 0 0 12px; padding-right: 40px; }
+  .d-meta { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 13px; color: var(--muted); margin-bottom: 24px; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+  .d-summary { font-size: 17px; line-height: 1.7; color: var(--ink-2); margin: 0 0 20px; font-weight: 300; }
+  .d-list { margin: 0 0 24px; padding: 0; list-style: none; }
+  .d-list li { position: relative; padding: 0 0 0 26px; margin: 0 0 12px; font-size: 15.5px; line-height: 1.6; }
+  .d-list li::before { content: ""; position: absolute; left: 4px; top: .72em; width: 8px; height: 1px; background: var(--accent); }
+  .d-list strong { font-weight: 600; color: var(--navy); }
+  .d-sub { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); margin: 26px 0 12px; font-weight: 500; }
+  .d-tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+  .d-tags li { font-size: 12.5px; padding: 6px 13px; border-radius: 999px; background: var(--bg); border: 1px solid var(--line); }
+  .d-link { color: var(--accent-deep); text-underline-offset: 3px; }
+  .d-link:hover { color: var(--ink); }
+
+  /* ---------- Reveal ---------- */
+  .js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
+  .js .reveal.in { opacity: 1; transform: none; }
+
+  /* Inline copies of the detail pop-ups, shown only when printing / saving as PDF */
+  .print-detail { display: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    html { scroll-behavior: auto; }
+    .js .reveal { opacity: 1; transform: none; }
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 960px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 48px; }
+    .sec-head, .sec-body { grid-template-columns: 1fr; gap: 14px; }
+    .sec-body .hint { margin-bottom: 8px; }
+    .skills-grid { grid-template-columns: 1fr; gap: 48px; }
+    .awards { grid-template-columns: 1fr; }
+    .entry-btn { grid-template-columns: 1fr 40px; gap: 6px 18px; }
+    .entry-date { grid-column: 1; grid-row: 1; }
+    .entry-main { grid-column: 1; grid-row: 2; }
+    .entry-loc { grid-column: 1; grid-row: 3; }
+    .entry-arrow { grid-column: 2; grid-row: 1 / 4; }
+    .contact-list { grid-template-columns: 1fr; }
+    .contact-item, .contact-item:not(:first-child) { border-right: 0; border-bottom: 1px solid rgba(255,255,255,.12); padding: 24px 0; }
+    .contact-item:hover { padding-left: 12px; }
+  }
+  @media (max-width: 820px) {
+    .menu-btn { display: block; }
+    .nav-links {
+      position: fixed; top: 72px; left: 0; right: 0; flex-direction: column; gap: 0; padding: 8px 28px 24px;
+      background: rgba(247,244,238,.98); box-shadow: 0 1px 0 var(--line);
+      transform: translateY(-8px); opacity: 0; visibility: hidden; transition: opacity .3s var(--ease), transform .3s var(--ease), visibility .3s;
+    }
+    .nav-links.open { transform: none; opacity: 1; visibility: visible; }
+    .nav-links a { display: block; padding: 14px 0; border-bottom: 1px solid var(--line); }
+    .nav-links a::after { display: none; }
+    .nav.menu-open { background: rgba(247,244,238,.98); }
+  }
+  @media (max-width: 600px) {
+    .container { padding: 0 20px; }
+    section.block { padding: 84px 0; }
+    .hero { padding-top: 104px; }
+    .hero::before, .hero::after { display: none; }
+    .lead { font-size: 16.5px; }
+    .hero-card { padding: 24px 22px 6px; }
+    .stat { grid-template-columns: 88px 1fr auto; }
+    .stat-num { font-size: 32px; }
+    .brand-name { display: none; }
+    .about-text p { font-size: 17px; }
+    .facts { grid-template-columns: 1fr; }
+    .fact { padding: 16px 0 0; }
+    .entry-org { font-size: 23px; }
+    .edu-card { grid-template-columns: 1fr; padding: 30px 26px; }
+    .gpa { border-left: 0; border-top: 1px solid var(--line); padding: 22px 0 0; text-align: left; }
+    .edu-school { font-size: 28px; }
+    .d-scroll { padding: 36px 24px 30px; }
+    .d-title { font-size: 28px; }
+    .scroll-cue { display: none; }
+    .contact { padding-top: 84px; }
+  }
+  /* ---------- Print / PDF ---------- */
+  @media print {
+    @page { size: A4; margin: 14mm 14mm 15mm; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    html { scroll-padding-top: 0; }
+    body { background: #fff; font-size: 10.5pt; line-height: 1.5; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .nav, .skip, .scroll-cue, .cta, .entry-arrow, .stat-arrow, .more, .tabs, dialog, .foot-inner a { display: none !important; }
+    .hint { visibility: hidden; }
+    .hero::before, .hero::after { display: none; }
+    .js .reveal { opacity: 1 !important; transform: none !important; }
+    .container { max-width: none; padding: 0; }
+    a { text-decoration: none; }
+
+    /* Hero */
+    .hero { min-height: 0; padding: 0 0 18pt; display: block; overflow: visible; }
+    .hero-grid { grid-template-columns: 1.3fr 1fr; gap: 26pt; align-items: center; }
+    .eyebrow { margin-bottom: 10pt; font-size: 8pt; }
+    h1 { font-size: 42pt; margin-bottom: 12pt; }
+    .lead { font-size: 11pt; margin: 0; }
+    .hero-card { padding: 12pt 16pt 2pt; box-shadow: none; }
+    .hero-card h2 { font-size: 9pt; margin-bottom: 2pt; }
+    .stat { grid-template-columns: 62pt 1fr; padding: 7pt 0; gap: 10pt; }
+    .stat-num { font-size: 22pt; }
+    .stat-label { font-size: 9pt; }
+
+    /* Section frame */
+    section.block { padding: 16pt 0; }
+    section.alt { background: transparent; }
+    .sec-head { grid-template-columns: 96pt 1fr; gap: 18pt; margin-bottom: 10pt; break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .sec-body { grid-template-columns: 96pt 1fr; gap: 18pt; }
+    .sec-num { font-size: 13pt; }
+    .sec-num span { font-size: 7.5pt; }
+    h2.title { font-size: 23pt; }
+
+    /* About */
+    .about-text p { font-size: 10.5pt; line-height: 1.6; margin-bottom: 8pt; }
+    .about-text p:first-child::first-letter { font-size: 38pt; padding: 4pt 7pt 0 0; }
+    .facts { margin-top: 12pt; }
+    .fact { padding-top: 8pt; }
+    .fact dt { font-size: 7pt; margin-bottom: 2pt; }
+    .fact dd { font-size: 12.5pt; }
+
+    /* Entries with their details */
+    .entries > li { border-bottom: 1px solid var(--line); break-inside: avoid; page-break-inside: avoid; }
+    .entry-btn {
+      grid-template-columns: 1fr auto; grid-template-areas: "main date"; position: relative;
+      gap: 0 16pt; padding: 9pt 0 4pt; border-bottom: 0; align-items: start;
+    }
+    .entry-btn::before { display: none; }
+    .entry-main { grid-area: main; grid-column: auto; grid-row: auto; }
+    .entry-date { grid-column: auto; grid-row: auto; grid-area: date; text-align: right; font-size: 8.5pt; color: var(--ink-2); }
+    .entry-loc { position: absolute; right: 0; top: calc(9pt + 13pt); text-align: right; font-size: 8.5pt; line-height: 1.5; }
+    .entry-org { font-size: 15pt; }
+    .entry-role { font-size: 9.5pt; margin-top: 0; font-style: italic; }
+    .badge { font-size: 6.5pt; padding: 1pt 6pt; }
+
+    .print-detail { display: block; padding: 2pt 0 9pt; }
+    .print-detail .d-org, .print-detail .d-title, .print-detail .d-meta, .print-detail .inline-hide { display: none; }
+    .print-detail .d-summary { font-size: 9.5pt; line-height: 1.5; margin: 0 0 4pt; color: var(--ink-2); }
+    .print-detail .d-list { margin: 0 0 4pt; }
+    .print-detail .d-list li { font-size: 9.5pt; line-height: 1.45; margin: 0 0 2.5pt; padding-left: 16pt; }
+    .print-detail .d-list li::before { left: 2pt; top: .7em; }
+    .print-detail .d-sub { font-size: 6.5pt; margin: 5pt 0 3pt; }
+    .print-detail .d-tags { gap: 4pt; }
+    .print-detail .d-tags li { font-size: 7.5pt; padding: 1pt 7pt; }
+    .print-detail .d-link { font-size: 9.5pt; }
+
+    /* Education */
+    .edu-card { padding: 12pt 18pt; box-shadow: none; gap: 18pt; break-inside: avoid; }
+    .edu-school { font-size: 19pt; }
+    .edu-degree { font-size: 10pt; margin: 2pt 0 6pt; }
+    .edu-meta { font-size: 8.5pt; }
+    .gpa { padding-left: 18pt; }
+    .gpa-num { font-size: 30pt; }
+    .gpa-label { font-size: 7pt; }
+    #education .print-detail { padding: 8pt 0 0 2pt; }
+
+    /* Achievements */
+    .awards { gap: 10pt; }
+    .award { padding: 11pt 13pt; gap: 4pt; box-shadow: none; break-inside: avoid; }
+    .award-mark { font-size: 20pt; }
+    .award-year { font-size: 7.5pt; }
+    .award-title { font-size: 14pt; }
+    .award-org { font-size: 8.5pt; line-height: 1.4; }
+
+    /* Skills: show every category */
+    .skills-grid { grid-template-columns: 1fr 1.25fr; gap: 22pt; break-inside: avoid; }
+    .sub { font-size: 7.5pt; margin-bottom: 6pt; }
+    .core li { font-size: 9.5pt; padding: 4.5pt 0; gap: 10pt; }
+    .panel, .panel[hidden] { display: block !important; padding: 7pt 11pt; min-height: 0; margin-bottom: 6pt; break-inside: avoid; }
+    .panel h3 { font-size: 11.5pt; margin: 0 0 4pt; }
+    .chips { gap: 4pt; }
+    .chips li { font-size: 8pt; padding: 1.5pt 8pt; }
+
+    /* Contact */
+    #skills { padding-bottom: 4pt; }
+    .contact { padding: 16pt 22pt 0; margin-top: 10pt; border-radius: 14px; break-inside: avoid; page-break-inside: avoid; }
+    .contact h2 { font-size: 24pt; margin-bottom: 4pt; }
+    .contact p.lead { font-size: 10pt; }
+    .contact .eyebrow { margin-bottom: 8pt; }
+    .contact-list { margin-top: 10pt; }
+    .contact-item, .contact-item:not(:first-child) { padding: 9pt 12pt; border-bottom: 0; border-right: 1px solid rgba(255,255,255,.12); }
+    .contact-item:last-child { border-right: 0; }
+    .contact-item:first-child { padding-left: 0; }
+    .contact-list { grid-template-columns: repeat(3, 1fr); }
+    .awards { grid-template-columns: repeat(3, 1fr); }
+    .facts { grid-template-columns: repeat(3, 1fr); }
+    .brand-name { display: inline; }
+    .contact-k { font-size: 7pt; margin-bottom: 2pt; }
+    .contact-v { font-size: 11.5pt; }
+    .contact-v::after { font-size: 8pt; }
+    footer { margin-top: 0; padding: 7pt 0 10pt; font-size: 8pt; }
+  }
+
+</style>
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#top" aria-label="Irene Maniury Panggabean, back to top">
+      <span class="mono" aria-hidden="true">IP</span>
+      <span class="brand-name">Irene Maniury Panggabean</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#leadership">Leadership</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="reveal">
+      <p class="eyebrow">Medan, Indonesia</p>
+      <h1>Irene Maniury<br><em>Panggabean</em></h1>
+      <p class="lead">Freight forwarding operations at DHL Global Forwarding, grounded in a Government Studies degree and experience across research, public institutions and stakeholder coordination.</p>
+      <div class="cta">
+        <a class="btn btn-solid" href="#experience">View experience <span aria-hidden="true">→</span></a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </div>
+
+    <div class="hero-card reveal" role="group" aria-label="Highlights">
+      <h2>Highlights</h2>
+      <button class="stat" type="button" data-detail="dhl">
+        <span class="stat-num">300+</span>
+        <span class="stat-label">International shipment files administered monthly</span>
+        <span class="stat-arrow" aria-hidden="true">→</span>
+      </button>
+      <button class="stat" type="button" data-detail="edu">
+        <span class="stat-num">3.95</span>
+        <span class="stat-label">GPA, Bachelor of Government Studies</span>
+        <span class="stat-arrow" aria-hidden="true">→</span>
+      </button>
+      <button class="stat" type="button" data-detail="kpu">
+        <span class="stat-num">2024</span>
+        <span class="stat-label">National election support at KPU Central Java</span>
+        <span class="stat-arrow" aria-hidden="true">→</span>
+      </button>
+      <button class="stat" type="button" data-detail="event">
+        <span class="stat-num">500+</span>
+        <span class="stat-label">Attendees at National Scholarstalk Chapter II</span>
+        <span class="stat-arrow" aria-hidden="true">→</span>
+      </button>
+    </div>
+  </div>
+  <a class="scroll-cue" href="#about">Scroll</a>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="block" id="about">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-num">01 <span>About</span></div>
+      <h2 class="title">Detail-oriented, adaptable, <em>and steady under pressure.</em></h2>
+    </div>
+    <div class="sec-body">
+      <div></div>
+      <div class="about-text reveal">
+        <p>I am a Government Studies graduate from Universitas Diponegoro with professional experience in international logistics, operational administration, research and stakeholder coordination.</p>
+        <p>I currently support freight forwarding operations at DHL Global Forwarding, working with cross-border documentation, regulatory compliance and logistics network analysis. My earlier roles in government institutions and customer-facing environments taught me to manage complex documentation and keep cross-functional work moving.</p>
+        <dl class="facts">
+          <div class="fact"><dt>Focus</dt><dd>Freight Forwarding Operations</dd></div>
+          <div class="fact"><dt>Education</dt><dd>B.A. Government Studies</dd></div>
+          <div class="fact"><dt>Based in</dt><dd>Medan, Indonesia</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="block alt" id="experience">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-num">02 <span>Experience</span></div>
+      <h2 class="title">Professional <em>experience</em></h2>
+    </div>
+    <div class="sec-body">
+      <p class="hint reveal"><span class="hint-icon" aria-hidden="true">i</span>Select a role to see the details.</p>
+      <ul class="entries reveal">
+        <li><button class="entry-btn" type="button" data-detail="dhl">
+          <span class="entry-date">Feb 2026 – Present</span>
+          <span class="entry-main"><span class="entry-org">DHL Global Forwarding<span class="badge">Current</span></span><span class="entry-role">Freight Forwarding Operations Apprentice</span></span>
+          <span class="entry-loc">Medan</span>
+          <span class="entry-arrow" aria-hidden="true">→</span>
+        </button></li>
+        <li><button class="entry-btn" type="button" data-detail="uniskai">
+          <span class="entry-date">Nov 2025 – Jan 2026</span>
+          <span class="entry-main"><span class="entry-org">Uniskai Petualangan Sedunia</span><span class="entry-role">Staff, Cruise Department</span></span>
+          <span class="entry-loc">Medan</span>
+          <span class="entry-arrow" aria-hidden="true">→</span>
+        </button></li>
+        <li><button class="entry-btn" type="button" data-detail="kpu">
+          <span class="entry-date">Dec 2023 – Feb 2024</span>
+          <span class="entry-main"><span class="entry-org">Komisi Pemilihan Umum Jawa Tengah</span><span class="entry-role">Secretary to the KPU Chairman and Commissioners</span></span>
+          <span class="entry-loc">Semarang</span>
+          <span class="entry-arrow" aria-hidden="true">→</span>
+        </button></li>
+        <li><button class="entry-btn" type="button" data-detail="lp3es">
+          <span class="entry-date">Oct 2022</span>
+          <span class="entry-main"><span class="entry-org">LP3ES</span><span class="entry-role">Social Media Data Analyst</span></span>
+          <span class="entry-loc">Semarang</span>
+          <span class="entry-arrow" aria-hidden="true">→</span>
+        </button></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section class="block" id="education">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-num">03 <span>Education</span></div>
+      <h2 class="title">Academic <em>foundation</em></h2>
+    </div>
+    <div class="sec-body">
+      <div></div>
+      <div class="reveal">
+        <button class="edu-card" type="button" data-detail="edu">
+          <span>
+            <span class="edu-school">Universitas Diponegoro</span>
+            <span class="edu-degree">Bachelor of Government Studies</span>
+            <span class="edu-meta"><span>Semarang, Indonesia</span><span>Aug 2021 – May 2025</span></span>
+            <span class="more">Publication &amp; details</span>
+          </span>
+          <span class="gpa"><span class="gpa-num">3.95</span><span class="gpa-label">GPA out of 4.00</span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LEADERSHIP ============ -->
+<section class="block alt" id="leadership">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-num">04 <span>Leadership</span></div>
+      <h2 class="title">Organizations &amp; <em>community impact</em></h2>
+    </div>
+    <div class="sec-body">
+      <p class="hint reveal"><span class="hint-icon" aria-hidden="true">i</span>Select an entry to see the details.</p>
+      <ul class="entries reveal">
+        <li><button class="entry-btn" type="button" data-detail="volunteer">
+          <span class="entry-date">Dec 2025</span>
+          <span class="entry-main"><span class="entry-org">Emergency Response Volunteer</span><span class="entry-role">Volunteer, flood relief</span></span>
+          <span class="entry-loc">Aceh Tamiang</span>
+          <span class="entry-arrow" aria-hidden="true">→</span>
+        </button></li>
+        <li><button class="entry-btn" type="button" data-detail="advocacy">
+          <span class="entry-date">Dec 2022 – Dec 2023</span>
+          <span class="entry-main"><span class="entry-org">Government Studies Student Association</span><span class="entry-role">Head of Advocacy and Student Welfare</span></span>
+          <span class="entry-loc">Semarang</span>
+          <span class="entry-arrow" aria-hidden="true">→</span>
+        </button></li>
+        <li><button class="entry-btn" type="button" data-detail="progress">
+          <span class="entry-date">May 2023 – Oct 2023</span>
+          <span class="entry-main"><span class="entry-org">PROGRESS</span><span class="entry-role">Sponsorship Director</span></span>
+          <span class="entry-loc">Semarang</span>
+          <span class="entry-arrow" aria-hidden="true">→</span>
+        </button></li>
+        <li><button class="entry-btn" type="button" data-detail="charity">
+          <span class="entry-date">Aug 2023</span>
+          <span class="entry-main"><span class="entry-org">Express Yourself</span><span class="entry-role">Charity Event Director</span></span>
+          <span class="entry-loc">Semarang</span>
+          <span class="entry-arrow" aria-hidden="true">→</span>
+        </button></li>
+        <li><button class="entry-btn" type="button" data-detail="event">
+          <span class="entry-date">Dec 2021 – Dec 2022</span>
+          <span class="entry-main"><span class="entry-org">Government Studies Student Association</span><span class="entry-role">Event Director</span></span>
+          <span class="entry-loc">Semarang</span>
+          <span class="entry-arrow" aria-hidden="true">→</span>
+        </button></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section class="block" id="achievements">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-num">05 <span>Recognition</span></div>
+      <h2 class="title">Achievements &amp; <em>recognitions</em></h2>
+    </div>
+    <div class="awards">
+      <article class="award reveal">
+        <span class="award-mark" aria-hidden="true">III</span>
+        <span class="award-year">2022</span>
+        <h3 class="award-title">3rd Place Winner</h3>
+        <p class="award-org">National Business Case Competition UNDIP, Business Administration Category</p>
+      </article>
+      <article class="award reveal">
+        <span class="award-mark" aria-hidden="true">✦</span>
+        <span class="award-year">2022</span>
+        <h3 class="award-title">Semifinalist</h3>
+        <p class="award-org">IDEAS Business Plan Competition, Faculty of Economics, Universitas Gadjah Mada</p>
+      </article>
+      <article class="award reveal">
+        <span class="award-mark" aria-hidden="true">★</span>
+        <span class="award-year">July 2023</span>
+        <h3 class="award-title">Staff of the Month</h3>
+        <p class="award-org">Himpunan Mahasiswa Program Studi Ilmu Pemerintahan</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="block alt" id="skills">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-num">06 <span>Skills</span></div>
+      <h2 class="title">Skills &amp; <em>certifications</em></h2>
+    </div>
+    <div class="skills-grid">
+      <div class="reveal">
+        <p class="sub">Core competencies</p>
+        <ul class="core">
+          <li>Freight Forwarding &amp; Supply Chain Operations</li>
+          <li>Shipping Documentation &amp; Customs Compliance</li>
+          <li>Operational Coordination &amp; Process Administration</li>
+          <li>Stakeholder Engagement &amp; Cross-Functional Collaboration</li>
+          <li>Business Research &amp; Logistics Network Analysis</li>
+          <li>Regulatory Compliance &amp; Documentation Management</li>
+          <li>Data Analysis, Reporting &amp; Problem Solving</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <p class="sub">Technical</p>
+        <div class="tabs" role="tablist" aria-label="Technical skill categories">
+          <button class="tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true">Logistics Systems</button>
+          <button class="tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1">Freight Operations</button>
+          <button class="tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1">Research &amp; Analytics</button>
+          <button class="tab" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false" tabindex="-1">Digital Tools</button>
+          <button class="tab" role="tab" id="tab-5" aria-controls="panel-5" aria-selected="false" tabindex="-1">Certifications</button>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1">
+          <h3>Logistics Systems</h3>
+          <ul class="chips"><li>CargoWise One (CW1)</li><li>Shipment Milestone Tracking</li><li>File Enrichment</li><li>HBL/MBL Management</li></ul>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
+          <h3>Freight Operations</h3>
+          <ul class="chips"><li>Carrier Booking Coordination</li><li>B/L Amendments</li><li>Vessel Schedule Monitoring</li><li>Manifest Reconciliation</li></ul>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
+          <h3>Research &amp; Analytics</h3>
+          <ul class="chips"><li>Market Research</li><li>Infrastructure Assessment</li><li>Qualitative &amp; Quantitative Research</li><li>Data Interpretation</li></ul>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-4" aria-labelledby="tab-4" hidden>
+          <h3>Digital Tools</h3>
+          <ul class="chips"><li>Microsoft Excel</li><li>Microsoft Word</li><li>Microsoft PowerPoint</li><li>Google Workspace</li><li>Empirit</li><li>Astramaya</li></ul>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-5" aria-labelledby="tab-5" hidden>
+          <h3>Certifications &amp; Training</h3>
+          <ul class="chips"><li>Air Freight Aerospace &amp; Aviation, Global Forwarding (Jun 2026)</li><li>ERP System CargoWise One OPS, AFR &amp; OFR (Feb 2026)</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="reveal">
+      <p class="eyebrow">07 · Contact</p>
+      <h2>Let’s work <em>together.</em></h2>
+      <p class="lead">Open to opportunities in freight forwarding, logistics operations and research. I would be glad to hear from you.</p>
+    </div>
+    <div class="contact-list reveal">
+      <a class="contact-item" href="mailto:irenemaniury@gmail.com">
+        <span class="contact-k">Email</span><span class="contact-v">irenemaniury@gmail.com</span>
+      </a>
+      <a class="contact-item" href="tel:+6281260417915">
+        <span class="contact-k">Phone</span><span class="contact-v">+62 812 6041 7915</span>
+      </a>
+      <a class="contact-item" href="https://www.linkedin.com/in/irenemaniury" target="_blank" rel="noopener noreferrer">
+        <span class="contact-k">LinkedIn</span><span class="contact-v">in/irenemaniury</span>
+      </a>
+    </div>
+  </div>
+  <footer>
+    <div class="container foot-inner">
+      <span>© <span id="year">2026</span> Irene Maniury Panggabean</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</section>
+
+<!-- ============ DETAIL DIALOG ============ -->
+<dialog class="detail" id="detail" aria-labelledby="detailTitle">
+  <button class="d-close" type="button" id="detailClose" aria-label="Close">×</button>
+  <div class="d-scroll" id="detailBody"></div>
+</dialog>
+
+<!-- ============ DETAIL CONTENT ============ -->
+<template id="d-dhl">
+  <p class="d-org">DHL Global Forwarding</p>
+  <h3 class="d-title">Freight Forwarding Operations Apprentice</h3>
+  <div class="d-meta"><span>Feb 2026 – Present</span><span>Medan, Indonesia</span></div>
+  <p class="d-summary">Supporting export and import freight operations across the West and North Region (Medan, Batam and Balikpapan), working with overseas control tower teams, carriers and internal stakeholders.</p>
+  <ul class="d-list">
+    <li>Administer <strong>300+ international shipment files</strong> monthly, from carrier bookings and vessel space to sailing schedules and shipping instruction deadlines.</li>
+    <li>Process Bill of Lading revisions and amendments, keeping carrier documents and shipment records consistent.</li>
+    <li>Maintain shipment data in CargoWise One: milestones, file enrichment, consolidations and HBL/MBL linking.</li>
+    <li>Support management research on ports, berths, vessel handling, airline cargo services and freight capacity.</li>
+  </ul>
+  <p class="d-sub">Training</p>
+  <ul class="d-tags"><li>Air Freight Aerospace &amp; Aviation (Jun 2026)</li><li>CargoWise One OPS, AFR &amp; OFR (Feb 2026)</li></ul>
+</template>
+
+<template id="d-uniskai">
+  <p class="d-org">Uniskai Petualangan Sedunia</p>
+  <h3 class="d-title">Staff, Cruise Department</h3>
+  <div class="d-meta"><span>Nov 2025 – Jan 2026</span><span>Medan, Indonesia</span></div>
+  <p class="d-summary">Provided consultative cruise travel advice, guiding clients from first inquiry through booking confirmation.</p>
+  <ul class="d-list">
+    <li>Handled consultations for <strong>20+ prospective travelers</strong> every week.</li>
+    <li>Built product knowledge across <strong>150+ cruise routes</strong> and offerings.</li>
+    <li>Matched recommendations to each client’s needs, budget and preferences.</li>
+  </ul>
+  <p class="d-sub">Focus</p>
+  <ul class="d-tags"><li>Client Consultation</li><li>Product Knowledge</li><li>Sales Support</li></ul>
+</template>
+
+<template id="d-kpu">
+  <p class="d-org">Komisi Pemilihan Umum Jawa Tengah</p>
+  <h3 class="d-title">Secretary to the KPU Chairman and Commissioners</h3>
+  <div class="d-meta"><span>Dec 2023 – Feb 2024</span><span>Semarang, Indonesia</span></div>
+  <p class="d-summary">Supported the senior officials of the Central Java General Elections Commission during Indonesia’s 2024 national election.</p>
+  <ul class="d-list">
+    <li>Coordinated protocol, scheduling and administration for the Chairman and Commissioners.</li>
+    <li>Managed and reviewed <strong>300+ official documents</strong> with national government institutions, in line with regulatory requirements.</li>
+    <li>Facilitated coordination among government stakeholders, improving institutional efficiency by <strong>70%</strong>.</li>
+  </ul>
+  <p class="d-sub">Focus</p>
+  <ul class="d-tags"><li>Executive Support</li><li>Protocol</li><li>Document Management</li><li>Inter-Agency Coordination</li></ul>
+</template>
+
+<template id="d-lp3es">
+  <p class="d-org">LP3ES</p>
+  <h3 class="d-title">Social Media Data Analyst</h3>
+  <div class="d-meta"><span>Oct 2022</span><span>Semarang, Indonesia</span></div>
+  <p class="d-summary">Conducted digital ethnographic research and data analysis to support evidence-based policy insights.</p>
+  <ul class="d-list">
+    <li>Analyzed <strong>5+ socio-political case studies</strong>.</li>
+    <li>Used real-time dashboards (Empirit and Astramaya), improving data accuracy and reporting reliability by <strong>80%</strong>.</li>
+    <li>Produced analytical reports for program evaluation and strategic decision-making.</li>
+  </ul>
+  <p class="d-sub">Focus</p>
+  <ul class="d-tags"><li>Digital Ethnography</li><li>Data Analysis</li><li>Research Reporting</li></ul>
+</template>
+
+<template id="d-edu">
+  <p class="d-org">Universitas Diponegoro</p>
+  <h3 class="d-title">Bachelor of Government Studies</h3>
+  <div class="d-meta"><span>Aug 2021 – May 2025</span><span>Semarang, Indonesia</span></div>
+  <ul class="d-list">
+    <li class="inline-hide"><strong>GPA 3.95</strong> out of 4.00.</li>
+    <li>Published research: <em>Transformation of Political Education Media in the Contemporary Political Era through the BijakMemilih.id Website</em>.</li>
+  </ul>
+  <a class="d-link" href="https://ejournal3.undip.ac.id/index.php/jpgs/article/view/49871" target="_blank" rel="noopener noreferrer">Read the publication ↗</a>
+</template>
+
+<template id="d-volunteer">
+  <p class="d-org">Emergency Response Volunteer</p>
+  <h3 class="d-title">Volunteer, Flood Relief</h3>
+  <div class="d-meta"><span>Dec 2025</span><span>Aceh Tamiang, Indonesia</span></div>
+  <ul class="d-list">
+    <li>Distributed food packages, clean water and hygiene kits with local NGOs and community leaders.</li>
+    <li>Helped clean and sanitize flood-affected schools, restoring learning spaces for <strong>300+ students</strong>.</li>
+  </ul>
+</template>
+
+<template id="d-advocacy">
+  <p class="d-org">Himpunan Mahasiswa Program Studi Ilmu Pemerintahan</p>
+  <h3 class="d-title">Head of Advocacy and Student Welfare</h3>
+  <div class="d-meta"><span>Dec 2022 – Dec 2023</span><span>Semarang, Indonesia</span></div>
+  <ul class="d-list">
+    <li>Led a team of <strong>10 members</strong> to deliver <strong>15+ major events</strong> across advocacy, tuition assistance and wellness programs.</li>
+    <li>Developed a sustainability operational framework that improved department efficiency and program effectiveness.</li>
+  </ul>
+</template>
+
+<template id="d-progress">
+  <p class="d-org">PROGRESS · Project of Government Culture, Science, and Sports</p>
+  <h3 class="d-title">Sponsorship Director</h3>
+  <div class="d-meta"><span>May 2023 – Oct 2023</span><span>Semarang, Indonesia</span></div>
+  <ul class="d-list">
+    <li>Directed a team of <strong>15 people</strong> in partnership development and proposal writing.</li>
+    <li>Secured <strong>IDR 50M+</strong> in funding through partnerships with major corporations.</li>
+  </ul>
+</template>
+
+<template id="d-charity">
+  <p class="d-org">Express Yourself · Community Service</p>
+  <h3 class="d-title">Charity Event Director</h3>
+  <div class="d-meta"><span>Aug 2023</span><span>Semarang, Indonesia</span></div>
+  <ul class="d-list">
+    <li>Led strategic planning for an HIV/AIDS awareness event with Central Java’s largest HIV/AIDS foundation.</li>
+    <li>Managed a budget of <strong>IDR 20M+</strong> for <strong>80+ participants</strong>.</li>
+  </ul>
+</template>
+
+<template id="d-event">
+  <p class="d-org">Himpunan Mahasiswa Program Studi Ilmu Pemerintahan</p>
+  <h3 class="d-title">Event Director</h3>
+  <div class="d-meta"><span>Dec 2021 – Dec 2022</span><span>Semarang, Indonesia</span></div>
+  <ul class="d-list">
+    <li>Organized National Scholarstalk Chapter II for <strong>500+ attendees</strong>, featuring LPDP scholarship recipients.</li>
+    <li>Managed <strong>150+ partnership and invitation documents</strong> for smooth stakeholder communication.</li>
+  </ul>
+</template>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---- Detail dialog ---- */
+  var dialog = document.getElementById('detail');
+  var body = document.getElementById('detailBody');
+  var closeBtn = document.getElementById('detailClose');
+  var lastTrigger = null;
+  var canDialog = typeof dialog.showModal === 'function';
+
+  function openDetail(id, trigger) {
+    var tpl = document.getElementById('d-' + id);
+    if (!tpl) return;
+    body.replaceChildren(tpl.content.cloneNode(true));
+    var title = body.querySelector('.d-title');
+    if (title) title.id = 'detailTitle';
+    body.scrollTop = 0;
+    lastTrigger = trigger || null;
+    document.documentElement.classList.add('modal-open');
+    if (canDialog) { dialog.showModal(); } else { dialog.setAttribute('open', ''); }
+    closeBtn.focus();
+  }
+  function closeDetail() {
+    if (canDialog) { if (dialog.open) dialog.close(); } else { dialog.removeAttribute('open'); onClosed(); }
+  }
+  function onClosed() {
+    document.documentElement.classList.remove('modal-open');
+    if (lastTrigger) { lastTrigger.focus({ preventScroll: true }); lastTrigger = null; }
+  }
+
+  document.querySelectorAll('[data-detail]').forEach(function (el) {
+    el.addEventListener('click', function () { openDetail(el.getAttribute('data-detail'), el); });
+  });
+  closeBtn.addEventListener('click', closeDetail);
+  dialog.addEventListener('close', onClosed);
+  dialog.addEventListener('click', function (e) {
+    // The dialog's content fills it entirely, so a click whose target is the dialog itself is a backdrop click.
+    if (e.target === dialog) closeDetail();
+  });
+
+  /* ---- Nav: scrolled state, mobile menu, active link ---- */
+  var nav = document.getElementById('nav');
+  var menuBtn = document.getElementById('menuBtn');
+  var links = document.getElementById('navLinks');
+
+  function onScroll() { nav.classList.toggle('scrolled', window.scrollY > 24); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  function setMenu(open) {
+    links.classList.toggle('open', open);
+    nav.classList.toggle('menu-open', open);
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  menuBtn.addEventListener('click', function () { setMenu(!links.classList.contains('open')); });
+  links.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && links.classList.contains('open')) setMenu(false); });
+  window.addEventListener('resize', function () { if (window.innerWidth > 820) setMenu(false); });
+
+  var navMap = {};
+  links.querySelectorAll('a').forEach(function (a) { navMap[a.getAttribute('href').slice(1)] = a; });
+  var tracked = ['about', 'experience', 'education', 'leadership', 'achievements', 'skills', 'contact']
+    .map(function (id) { return document.getElementById(id); });
+
+  function updateActive() {
+    var y = window.scrollY + window.innerHeight * 0.35;
+    var current = null;
+    tracked.forEach(function (s) { if (s && s.offsetTop <= y) current = s.id; });
+    if ((window.innerHeight + window.scrollY) >= document.documentElement.scrollHeight - 4) current = 'contact';
+    Object.keys(navMap).forEach(function (k) { navMap[k].classList.toggle('active', k === current); });
+  }
+  window.addEventListener('scroll', updateActive, { passive: true });
+  window.addEventListener('resize', updateActive);
+  updateActive();
+
+  /* ---- Skill tabs ---- */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  function selectTab(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', String(on));
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { selectTab(t, false); });
+    t.addEventListener('keydown', function (e) {
+      var n = null;
+      if (e.key === 'ArrowRight') n = tabs[(i + 1) % tabs.length];
+      else if (e.key === 'ArrowLeft') n = tabs[(i - 1 + tabs.length) % tabs.length];
+      else if (e.key === 'Home') n = tabs[0];
+      else if (e.key === 'End') n = tabs[tabs.length - 1];
+      if (n) { e.preventDefault(); selectTab(n, true); }
+    });
+  });
+
+  /* ---- Reveal on scroll ---- */
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* ---- Inline copies of each detail, shown only in print / PDF ---- */
+  document.querySelectorAll('.entry-btn[data-detail], .edu-card[data-detail]').forEach(function (btn) {
+    var tpl = document.getElementById('d-' + btn.getAttribute('data-detail'));
+    if (!tpl) return;
+    var div = document.createElement('div');
+    div.className = 'print-detail';
+    div.setAttribute('aria-hidden', 'true');
+    div.appendChild(tpl.content.cloneNode(true));
+    btn.insertAdjacentElement('afterend', div);
+  });
+
+  document.getElementById('year').textContent = String(new Date().getFullYear());
+})();
+</script>
+</body>
+</html>
